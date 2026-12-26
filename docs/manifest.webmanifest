@@ -1,0 +1,9 @@
+{
+  "name": "RALES IDX Support Alert",
+  "short_name": "RALES Alert",
+  "start_url": "../web/index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": []
+}

@@ -1,0 +1,18 @@
+{
+  "updated_at": "2026-12-26",
+  "timeframe": "1D",
+  "default_rules": {
+    "alert_on": "bar_close",
+    "cooldown_days": 3,
+    "weekly_reset": true
+  },
+  "items": [
+    { "ticker": "BMRI.JK", "support_low": 3670, "support_high": 3670, "status": "ACTIVE" },
+    { "ticker": "BBNI.JK", "support_low": 3190, "support_high": 3240, "status": "ACTIVE" },
+    { "ticker": "BBRI.JK", "support_low": 2930, "support_high": 2930, "status": "ACTIVE" },
+    { "ticker": "MDKA.JK", "support_low": 1750, "support_high": 1870, "status": "ACTIVE" },
+    { "ticker": "ADRO.JK", "support_low": 2310, "support_high": 2320, "status": "ACTIVE" },
+    { "ticker": "INCO.JK", "support_low": 3350, "support_high": 3460, "status": "SECONDARY" },
+    { "ticker": "BRMS.JK", "support_low": 220, "support_high": 234, "status": "PAUSED" }
+  ]
+}

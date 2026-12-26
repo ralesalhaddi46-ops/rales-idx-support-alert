@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RALES IDX Support Alert</title>
+  <link rel="manifest" href="../docs/manifest.webmanifest" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>RALES IDX Support Alert</h1>
+    <div class="sub">Pemantau support saham IDX (mode lokal &amp; PWA)</div>
+
+    <div class="card">
+      <h3>Tambah Emiten Watchlist</h3>
+      <form id="add-form">
+        <input id="ticker" placeholder="Contoh: CLEO.JK" required />
+        <input id="low" type="number" placeholder="Support Low" required />
+        <input id="high" type="number" placeholder="Support High" required />
+        <select id="status">
+          <option value="ACTIVE">ACTIVE</option>
+          <option value="SECONDARY">SECONDARY</option>
+          <option value="PAUSED">PAUSED</option>
+        </select>
+        <button type="submit">Tambah</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h3>Daftar Watchlist</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Ticker</th>
+            <th>Support Low</th>
+            <th>Support High</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="watchlist-body"></tbody>
+      </table>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
