@@ -1,72 +1,72 @@
 {
-  "last_run_wib": "2026-12-26 11:19:28 WIB",
-  "last_bar_date": "2026-12-23",
+  "last_run_wib": "2026-12-29 03:17:10 WIB",
+  "last_bar_date": "2026-12-28",
   "states": {
     "BMRI.JK": {
       "status": "IDLE",
       "support_sig": "3670.0-3670.0",
-      "last_bar_date": "2026-12-23",
+      "last_bar_date": "2026-12-28",
       "last_signal": "ABOVE_SUPPORT",
       "last_trigger_date": null,
-      "last_close": 3950.0,
+      "last_close": NaN,
       "candle_dir": "DOJI",
       "rsi14": 53.92,
-      "vol_ratio": 0.41
+      "vol_ratio": 0.51
     },
     "BBNI.JK": {
       "status": "TRIGGERED",
       "support_sig": "3190.0-3240.0",
-      "last_bar_date": "2026-12-23",
-      "last_signal": "WATCH_NEAR_SUPPORT",
+      "last_bar_date": "2026-12-28",
+      "last_signal": "ABOVE_SUPPORT",
       "last_trigger_date": "2026-12-23",
-      "last_close": 3290.0,
-      "candle_dir": "BEARISH",
+      "last_close": NaN,
+      "candle_dir": "DOJI",
       "rsi14": 37.83,
-      "vol_ratio": 0.73
+      "vol_ratio": 0.74
     },
     "BBRI.JK": {
       "status": "IDLE",
       "support_sig": "2930.0-2930.0",
-      "last_bar_date": "2026-12-23",
+      "last_bar_date": "2026-12-28",
       "last_signal": "ABOVE_SUPPORT",
       "last_trigger_date": null,
-      "last_close": 2990.0,
+      "last_close": NaN,
       "candle_dir": "DOJI",
-      "rsi14": 50.26,
-      "vol_ratio": 0.75
+      "rsi14": 50.25,
+      "vol_ratio": 0.97
     },
     "MDKA.JK": {
       "status": "TRIGGERED",
       "support_sig": "1750.0-1870.0",
-      "last_bar_date": "2026-12-23",
-      "last_signal": "AT_SUPPORT",
+      "last_bar_date": "2026-12-28",
+      "last_signal": "ABOVE_SUPPORT",
       "last_trigger_date": "2026-12-23",
-      "last_close": 1825.0,
-      "candle_dir": "BULLISH",
-      "rsi14": 39.98,
-      "vol_ratio": 0.34
+      "last_close": NaN,
+      "candle_dir": "DOJI",
+      "rsi14": 39.97,
+      "vol_ratio": 0.31
     },
     "ADRO.JK": {
       "status": "IDLE",
       "support_sig": "2310.0-2320.0",
-      "last_bar_date": "2026-12-23",
+      "last_bar_date": "2026-12-28",
       "last_signal": "ABOVE_SUPPORT",
       "last_trigger_date": null,
-      "last_close": 2370.0,
+      "last_close": NaN,
       "candle_dir": "DOJI",
       "rsi14": 45.31,
-      "vol_ratio": 0.64
+      "vol_ratio": 0.55
     },
     "INCO.JK": {
       "status": "IDLE",
       "support_sig": "3350.0-3460.0",
-      "last_bar_date": "2026-12-23",
+      "last_bar_date": "2026-12-28",
       "last_signal": "ABOVE_SUPPORT",
       "last_trigger_date": null,
-      "last_close": 3580.0,
-      "candle_dir": "BEARISH",
+      "last_close": NaN,
+      "candle_dir": "DOJI",
       "rsi14": 50.35,
-      "vol_ratio": 0.48
+      "vol_ratio": 0.3
     }
   }
 }
